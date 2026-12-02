@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Semáforo de IA de Conexiones Inteligentes NEA: guía para docentes, estudiantes y familias sobre el uso de inteligencia artificial en las tareas escolares.">
+<link rel="icon" href="assets/nea-logo.png">
+<title>Semáforo de IA NEA</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+<symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+<symbol id="i-book-open" viewBox="0 0 24 24"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></symbol>
+<symbol id="i-brain" viewBox="0 0 24 24"><path d="M12 18V5"/><path d="M15 13a4.17 4.17 0 0 1-3-4 4.17 4.17 0 0 1-3 4"/><path d="M17.598 6.5A3 3 0 1 0 12 5a3 3 0 1 0-5.598 1.5"/><path d="M17.997 5.125a4 4 0 0 1 2.526 5.77"/><path d="M18 18a4 4 0 0 0 2-7.464"/><path d="M19.967 17.483A4 4 0 1 1 12 18a4 4 0 1 1-7.967-.517"/><path d="M6 18a4 4 0 0 1-2-7.464"/><path d="M6.003 5.125a4 4 0 0 0-2.526 5.77"/></symbol>
+<symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="M10 9H8"/><path d="M16 13H8"/><path d="M16 17H8"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2"/><path d="M14 10V4a2 2 0 0 0-2-2a2 2 0 0 0-2 2v2"/><path d="M10 10.5V6a2 2 0 0 0-2-2a2 2 0 0 0-2 2v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></symbol>
+<symbol id="i-lightbulb" viewBox="0 0 24 24"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></symbol>
+<symbol id="i-messages-square" viewBox="0 0 24 24"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/><path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1"/></symbol>
+<symbol id="i-smartphone" viewBox="0 0 24 24"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></symbol>
+<symbol id="i-sparkles" viewBox="0 0 24 24"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z"/><path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12"/><path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34"/><circle cx="11" cy="11" r="8"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24"><path d="M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/><path d="M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z"/></symbol>
+<symbol id="i-house" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+<symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m4.9 4.9 14.2 14.2"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+<symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></symbol>
+<symbol id="i-pencil" viewBox="0 0 24 24"><path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"/><path d="m15 5 4 4"/></symbol>
+<symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></symbol>
+<symbol id="i-clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></symbol>
+<symbol id="i-mouse" viewBox="0 0 24 24"><path d="M14 4.1 12 6"/><path d="m5.1 8-2.9-.8"/><path d="m6 12-1.9 2"/><path d="M7.2 2.2 8 5.1"/><path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="bar" aria-hidden="true"></div>
+  <div class="container nav">
+    <a href="#inicio" class="brand-link">
+      <img src="assets/nea-logo.png" alt="Logo Colegio NEA" width="120" height="112">
+      <span class="sep" aria-hidden="true"></span>
+      <span class="names"><b>Semáforo de IA</b><small>Conexiones Inteligentes NEA</small></span>
+    </a>
+    <nav class="aud" aria-label="Elegí tu versión">
+      <a href="#inicio" data-view="inicio" class="home"><svg class="ico"><use href="#i-house"/></svg><span class="txt">Inicio</span></a>
+      <a href="#docentes" data-view="docentes"><svg class="ico"><use href="#i-cap"/></svg>Docentes</a>
+      <a href="#estudiantes" data-view="estudiantes"><svg class="ico"><use href="#i-pencil"/></svg>Estudiantes</a>
+      <a href="#familias" data-view="familias"><svg class="ico"><use href="#i-users"/></svg>Familias</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- ======================= PORTADA ======================= -->
+<div class="view" id="inicio">
+  <section class="panel">
+    <div class="landing">
+      <div class="sem" aria-hidden="true">
+        <span class="lamp lv-rojo"><span class="bulb"></span><span class="lab"><b>Rojo</b><small>Sin IA</small></span></span>
+        <span class="lamp lv-amarillo"><span class="bulb"></span><span class="lab"><b>Amarillo</b><small>Con pautas</small></span></span>
+        <span class="lamp lv-verde"><span class="bulb"></span><span class="lab"><b>Verde</b><small>Uso libre</small></span></span>
+      </div>
+      <div class="copy glass">
+        <div class="blob" aria-hidden="true"></div>
+        <h1 class="display">Semáforo de IA: <span class="grad-text">una luz para cada tarea</span></h1>
+        <p class="prose">Una guía de Conexiones Inteligentes NEA para usar la inteligencia artificial en las tareas escolares con criterio. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.</p>
+        <nav class="ctas" aria-label="Elegí tu versión">
+          <a class="btn btn-primary" href="#estudiantes"><svg class="ico"><use href="#i-pencil"/></svg>Estudiantes</a>
+          <a class="btn btn-primary" href="#familias"><svg class="ico"><use href="#i-users"/></svg>Familias</a>
+          <a class="btn btn-primary" href="#docentes"><svg class="ico"><use href="#i-cap"/></svg>Docentes</a>
+        </nav>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ======================= DOCENTES ======================= -->
+<div class="view" id="docentes" hidden>
+  <section class="panel"><div class="inner">
+    <div class="hero glass">
+      <div class="blob" aria-hidden="true"></div>
+      <div class="first">
+        <h1 class="display">¿Qué luz le pongo <span class="grad-text">a esta tarea?</span></h1>
+        <p class="prose">Cada tarea lleva una luz que indica cuánto se puede usar la IA. Tocá una luz para ver cuándo asignarla, ejemplos y las pautas para la consigna. Si dudás, usá el asistente más abajo.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="sem-col">
+        <div class="sem" role="group" aria-label="Semáforo">
+          <button type="button" class="lamp lv-rojo" data-light="rojo" aria-pressed="false"><span class="bulb"></span><span class="lab"><b>Rojo</b><small>Sin IA</small></span></button>
+          <button type="button" class="lamp lv-amarillo" data-light="amarillo" aria-pressed="false"><span class="bulb"></span><span class="lab"><b>Amarillo</b><small>Con pautas</small></span></button>
+          <button type="button" class="lamp lv-verde" data-light="verde" aria-pressed="false"><span class="bulb"></span><span class="lab"><b>Verde</b><small>Uso libre</small></span></button>
+        </div>
+        <span class="sem-hint"><svg class="ico"><use href="#i-mouse"/></svg>Tocá una luz</span>
+        <button type="button" class="btn btn-ghost btn-sm sem-reset" hidden>Ver las tres luces</button>
+      </div>
+
+      <div class="panels" aria-live="polite">
+        <div class="lpanel" data-light="todas">
+          <div class="ov">
+            <button type="button" class="ov-item glass lv-rojo" data-go="rojo"><span class="ldot"></span><span><b>Rojo: el proceso es el aprendizaje</b><span>La IA haría justo lo que el estudiante tiene que aprender: crear, escribir, comprender, razonar.</span></span><svg class="ico go-ico"><use href="#i-arrow-right"/></svg></button>
+            <button type="button" class="ov-item glass lv-amarillo" data-go="amarillo"><span class="ldot"></span><span><b>Amarillo: apoyo con límites claros</b><span>La IA ayuda en una parte, sin datos personales y verificando todo lo que devuelve.</span></span><svg class="ico go-ico"><use href="#i-arrow-right"/></svg></button>
+            <button type="button" class="ov-item glass lv-verde" data-go="verde"><span class="ldot"></span><span><b>Verde: trabajar en compañía</b><span>Tareas de apoyo, organización o práctica. Solo se pide mencionar el uso.</span></span><svg class="ico go-ico"><use href="#i-arrow-right"/></svg></button>
+          </div>
+          <div class="aic-strip"><span class="badge light"><svg class="ico"><use href="#i-info"/></svg></span><p>La luz no se asigna por materia ni por año: se asigna por tarea, según lo que esa tarea busca enseñar o evaluar.</p></div>
+        </div>
+
+        <!-- Docentes: rojo -->
+        <div class="lpanel lv-rojo" data-light="rojo" hidden>
+          <div class="lhead glass"><span class="big"></span><div><h2>Rojo</h2><p>El proceso es el aprendizaje. Si la IA lo hace, la tarea pierde sentido aunque el resultado se vea bien.</p><span class="lpill">Sin IA</span></div></div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-target"/></svg>Asignala cuando</p>
+            <div class="conds">
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-brain"/></svg></span>La habilidad que evaluás es la misma que haría la IA: escribir un argumento, interpretar un texto, resolver un problema.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-sparkles"/></svg></span>Es una producción creativa o que expresa la voz personal del estudiante.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-clipboard"/></svg></span>Es una evaluación individual o de acreditación.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-layers"/></svg></span>Es una habilidad que todavía está en construcción, sobre todo en los primeros años.</div>
+            </div>
+          </div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-book-open"/></svg>Ejemplos</p>
+            <div class="ejemplos">
+              <div class="ejemplo glass"><span class="mat">Prácticas del Lenguaje</span><b>Análisis de un cuento leído en clase</b><span>La comprensión lectora es el objetivo.</span></div>
+              <div class="ejemplo glass"><span class="mat">Matemática</span><b>Guía de ejercicios que se evalúa</b><span>Evalúa el razonamiento propio.</span></div>
+              <div class="ejemplo glass"><span class="mat">Educación Artística</span><b>Ilustración para el afiche del Museo Tecno-Vintage</b><span>Producción creativa con voz propia.</span></div>
+              <div class="ejemplo glass"><span class="mat">Cualquier materia</span><b>Bitácora o autoevaluación</b><span>Expresa lo que piensa y siente el estudiante.</span></div>
+            </div>
+          </div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-hand"/></svg>Para acompañar</p>
+            <div class="tl-track"><div class="rail" aria-hidden="true"></div>
+              <ol class="tl-steps">
+                <li><span class="tl-dot"><svg class="ico"><use href="#i-users"/></svg></span><div class="tl-txt"><p class="lbl">En el aula</p><p>Hacé una parte del trabajo en clase.</p></div></li>
+                <li><span class="tl-dot"><svg class="ico"><use href="#i-pencil"/></svg></span><div class="tl-txt"><p class="lbl">Con evidencias</p><p>Pedí borradores a mano o esquemas previos.</p></div></li>
+                <li><span class="tl-dot"><svg class="ico"><use href="#i-messages-square"/></svg></span><div class="tl-txt"><p class="lbl">Ante una duda</p><p>Una breve defensa oral aclara mucho.</p></div></li>
+              </ol>
+            </div>
+          </div>
+          <div class="pautas-box glass">
+            <p class="block-title" style="margin:0"><svg class="ico"><use href="#i-file-text"/></svg>Pautas para la consigna</p>
+            <div class="copybox" id="txt-rojo">🔴 ROJO (sin IA)
+1. No se permite usar IA en ninguna etapa de esta tarea.
+2. El trabajo tiene que reflejar tu propio proceso.
+3. Completá igual la declaración, confirmando que no usaste IA.</div>
+            <div class="row"><button type="button" class="btn btn-primary btn-sm" data-copy="txt-rojo"><svg class="ico"><use href="#i-copy"/></svg>Copiar pautas</button><span class="copied" aria-live="polite"></span></div>
+          </div>
+        </div>
+
+        <!-- Docentes: amarillo -->
+        <div class="lpanel lv-amarillo" data-light="amarillo" hidden>
+          <div class="lhead glass"><span class="big"></span><div><h2>Amarillo</h2><p>La IA puede ayudar en una parte del proceso, con reglas sobre qué datos no compartir y cómo verificar lo que devuelve.</p><span class="lpill">Con pautas</span></div></div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-target"/></svg>Asignala cuando</p>
+            <div class="conds">
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-search"/></svg></span>Requiere datos, hechos, fechas o citas que la IA podría inventar.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-compass"/></svg></span>El tema es sensible o tiene varias miradas: historia reciente, salud, identidad.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-shield-check"/></svg></span>Podría llevar a escribir datos personales, y se puede trabajar con datos anonimizados.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-eye"/></svg></span>El uso crítico de la IA forma parte del objetivo.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-layers"/></svg></span>La IA intervendría en una parte importante, pero no en el núcleo de la tarea.</div>
+            </div>
+          </div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-book-open"/></svg>Ejemplos</p>
+            <div class="ejemplos">
+              <div class="ejemplo glass"><span class="mat">Historia</span><b>Informe sobre la Revolución de Mayo con fuentes</b><span>Puede buscar, pero hay riesgo de datos inventados.</span></div>
+              <div class="ejemplo glass"><span class="mat">Innovación Tecnológica</span><b>Depurar el código de un proyecto con Arduino</b><span>Puede pedir ayuda, pero explica qué cambió y por qué.</span></div>
+              <div class="ejemplo glass"><span class="mat">Biología</span><b>Análisis de una encuesta a familias</b><span>Solo con datos anonimizados.</span></div>
+              <div class="ejemplo glass"><span class="mat">Prácticas del Lenguaje</span><b>Devolución sobre un borrador propio</b><span>Sugerencias sin reescribir el texto.</span></div>
+            </div>
+          </div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-hand"/></svg>Para acompañar</p>
+            <div class="tl-track"><div class="rail" aria-hidden="true"></div>
+              <ol class="tl-steps">
+                <li><span class="tl-dot"><svg class="ico"><use href="#i-target"/></svg></span><div class="tl-txt"><p class="lbl">Al asignar</p><p>Aclarás qué parte se puede hacer con IA y cuál no.</p></div></li>
+                <li><span class="tl-dot"><svg class="ico"><use href="#i-messages-square"/></svg></span><div class="tl-txt"><p class="lbl">Durante</p><p>Pedí una bitácora con las preguntas que le hicieron a la IA.</p></div></li>
+                <li><span class="tl-dot"><svg class="ico"><use href="#i-file-text"/></svg></span><div class="tl-txt"><p class="lbl">Al corregir</p><p>Leé la declaración y revisá las fuentes.</p></div></li>
+              </ol>
+            </div>
+          </div>
+          <div class="pautas-box glass">
+            <p class="block-title" style="margin:0"><svg class="ico"><use href="#i-file-text"/></svg>Pautas para la consigna</p>
+            <div class="copybox" id="txt-amarillo">🟡 AMARILLO (IA con pautas)
+1. Podés usar IA como apoyo, no para producir la entrega.
+2. No escribas datos personales tuyos, de otras personas ni del colegio.
+3. Verificá cada dato en al menos dos fuentes confiables.
+4. Reescribí con tus palabras y completá la declaración de uso.</div>
+            <div class="row"><button type="button" class="btn btn-primary btn-sm" data-copy="txt-amarillo"><svg class="ico"><use href="#i-copy"/></svg>Copiar pautas</button><span class="copied" aria-live="polite"></span></div>
+          </div>
+        </div>
+
+        <!-- Docentes: verde -->
+        <div class="lpanel lv-verde" data-light="verde" hidden>
+          <div class="lhead glass"><span class="big"></span><div><h2>Verde</h2><p>La IA acompaña tareas de apoyo, organización o práctica. Solo se pide mencionar su uso y no compartir datos personales.</p><span class="lpill">Uso libre</span></div></div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-target"/></svg>Asignala cuando</p>
+            <div class="conds">
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-calendar"/></svg></span>La IA es un apoyo: organizar, repasar, formatear o explicar de otra forma.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-shield-check"/></svg></span>No hay riesgo de información inventada ni de datos personales.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-check"/></svg></span>Un error de la IA no cambiaría el resultado del trabajo.</div>
+            </div>
+          </div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-book-open"/></svg>Ejemplos</p>
+            <div class="ejemplos">
+              <div class="ejemplo glass"><span class="mat">Prácticas del Lenguaje</span><b>Revisar la ortografía de un texto propio</b><span>El texto ya es del estudiante.</span></div>
+              <div class="ejemplo glass"><span class="mat">Matemática</span><b>Pedir otra explicación de un ejercicio ya intentado</b><span>Funciona como tutor después del intento.</span></div>
+              <div class="ejemplo glass"><span class="mat">Inglés</span><b>Practicar conversación antes de una exposición</b><span>Práctica de apoyo, sin evaluación directa.</span></div>
+              <div class="ejemplo glass"><span class="mat">NTICx</span><b>Cronograma de un proyecto grupal</b><span>Organización: la IA es apoyo.</span></div>
+            </div>
+          </div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-hand"/></svg>Para acompañar</p>
+            <div class="tl-track"><div class="rail" aria-hidden="true"></div>
+              <ol class="tl-steps">
+                <li><span class="tl-dot"><svg class="ico"><use href="#i-users"/></svg></span><div class="tl-txt"><p class="lbl">Equidad</p><p>Si no todo el curso tiene acceso, el uso es opcional.</p></div></li>
+                <li><span class="tl-dot"><svg class="ico"><use href="#i-shield-check"/></svg></span><div class="tl-txt"><p class="lbl">Edad</p><p>Sugerí solo herramientas aptas para la edad del curso.</p></div></li>
+                <li><span class="tl-dot"><svg class="ico"><use href="#i-file-text"/></svg></span><div class="tl-txt"><p class="lbl">Entrega</p><p>Recordá que mencionen el uso.</p></div></li>
+              </ol>
+            </div>
+          </div>
+          <div class="pautas-box glass">
+            <p class="block-title" style="margin:0"><svg class="ico"><use href="#i-file-text"/></svg>Pautas para la consigna</p>
+            <div class="copybox" id="txt-verde">🟢 VERDE (IA permitida)
+1. Podés trabajar en compañía de la IA.
+2. Mencioná qué herramienta usaste y para qué.
+3. No compartas datos personales.</div>
+            <div class="row"><button type="button" class="btn btn-primary btn-sm" data-copy="txt-verde"><svg class="ico"><use href="#i-copy"/></svg>Copiar pautas</button><span class="copied" aria-live="polite"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="panel" id="criterios"><div class="inner">
+    <div class="sec-head">
+      <h2 class="h2">Preguntas para hacerse <span class="grad-text">antes de asignar</span></h2>
+      <p class="prose">Abrí cada eje y recorrelos en orden. El primero pesa más: si ya marca rojo, el resto sirve para ajustar las pautas.</p>
+    </div>
+    <div class="accordion">
+      <details class="glass" open>
+        <summary><span class="badge brand"><svg class="ico"><use href="#i-target"/></svg></span><span class="t"><small>Eje 1</small><b>Objetivo de aprendizaje</b><span>¿Qué quiero que aprenda o demuestre?</span></span><svg class="ico chev"><use href="#i-chevron-down"/></svg></summary>
+        <div class="drows">
+          <div class="drow"><span class="q"><b>¿La habilidad que quiero desarrollar es la misma que haría la IA?</b></span><span class="res lv-rojo"><span class="ldot"></span>Si es así, rojo</span></div>
+          <div class="drow"><span class="q"><b>¿Es una producción creativa o con voz personal?</b></span><span class="res lv-rojo"><span class="ldot"></span>Si es así, rojo</span></div>
+          <div class="drow"><span class="q"><b>¿Es una habilidad que todavía está en construcción?</b></span><span class="res lv-rojo"><span class="ldot"></span>Rojo, o amarillo guiado</span></div>
+          <div class="drow"><span class="q"><b>¿El uso crítico de la IA forma parte del objetivo?</b></span><span class="res lv-amarillo"><span class="ldot"></span>Amarillo guiado</span></div>
+        </div>
+      </details>
+      <details class="glass">
+        <summary><span class="badge brand"><svg class="ico"><use href="#i-clipboard"/></svg></span><span class="t"><small>Eje 2</small><b>Evaluación y evidencia</b><span>¿Cómo sé que el trabajo es suyo?</span></span><svg class="ico chev"><use href="#i-chevron-down"/></svg></summary>
+        <div class="drows">
+          <div class="drow"><span class="q"><b>¿Es una evaluación individual o de acreditación?</b></span><span class="res lv-rojo"><span class="ldot"></span>Rojo, en clase</span></div>
+          <div class="drow"><span class="q"><b>¿Voy a poder ver el proceso?</b><span>Borradores, apuntes, trabajo en clase, defensa oral.</span></span><span class="res"><svg class="ico"><use href="#i-eye"/></svg>Si no, pedí evidencias</span></div>
+          <div class="drow"><span class="q"><b>¿Evalúo el producto final o el recorrido?</b></span><span class="res"><svg class="ico"><use href="#i-file-text"/></svg>Recorrido: la declaración cuenta</span></div>
+        </div>
+      </details>
+      <details class="glass">
+        <summary><span class="badge brand"><svg class="ico"><use href="#i-search"/></svg></span><span class="t"><small>Eje 3</small><b>Información y fuentes</b><span>¿Qué pasa si la IA se equivoca?</span></span><svg class="ico chev"><use href="#i-chevron-down"/></svg></summary>
+        <div class="drows">
+          <div class="drow"><span class="q"><b>¿La tarea requiere datos, hechos, fechas o citas?</b></span><span class="res lv-amarillo"><span class="ldot"></span>Amarillo, dos fuentes</span></div>
+          <div class="drow"><span class="q"><b>¿El tema es sensible o tiene varias miradas?</b></span><span class="res lv-amarillo"><span class="ldot"></span>Amarillo, revisar sesgos</span></div>
+          <div class="drow"><span class="q"><b>¿Un error de la IA cambiaría el resultado?</b></span><span class="res"><svg class="ico"><use href="#i-ban"/></svg>Si es así, nunca verde</span></div>
+        </div>
+      </details>
+      <details class="glass">
+        <summary><span class="badge brand"><svg class="ico"><use href="#i-shield-check"/></svg></span><span class="t"><small>Eje 4</small><b>Datos y privacidad</b><span>¿Qué podría terminar en un chat?</span></span><svg class="ico chev"><use href="#i-chevron-down"/></svg></summary>
+        <div class="drows">
+          <div class="drow"><span class="q"><b>¿Podría llevar a escribir datos personales?</b><span>Nombres, fotos, DNI, direcciones, información de compañeros o familias.</span></span><span class="res lv-amarillo"><span class="ldot"></span>Amarillo, prohibir cargarlos</span></div>
+          <div class="drow"><span class="q"><b>¿Incluye información del colegio o de una encuesta propia?</b></span><span class="res"><svg class="ico"><use href="#i-shield-check"/></svg>Solo datos anonimizados</span></div>
+          <div class="drow"><span class="q"><b>¿No hay forma de hacerla sin datos sensibles?</b></span><span class="res lv-rojo"><span class="ldot"></span>Rojo en esa parte</span></div>
+        </div>
+      </details>
+      <details class="glass">
+        <summary><span class="badge brand"><svg class="ico"><use href="#i-users"/></svg></span><span class="t"><small>Eje 5</small><b>Contexto y equidad</b><span>¿Todos pueden usarla en igualdad?</span></span><svg class="ico chev"><use href="#i-chevron-down"/></svg></summary>
+        <div class="drows">
+          <div class="drow"><span class="q"><b>¿Todo el curso tiene acceso a una herramienta?</b></span><span class="res"><svg class="ico"><use href="#i-users"/></svg>Si no, nunca obligatoria</span></div>
+          <div class="drow"><span class="q"><b>¿La herramienta es apta para la edad?</b><span>Muchas exigen edad mínima o consentimiento familiar; algunas solo admiten mayores de 18.</span></span><span class="res"><svg class="ico"><use href="#i-shield-check"/></svg>Revisarlo antes de sugerirla</span></div>
+          <div class="drow"><span class="q"><b>¿La IA es el núcleo o un apoyo?</b></span><span class="res lv-verde"><span class="ldot"></span>Apoyo sin riesgos: verde</span></div>
+        </div>
+      </details>
+    </div>
+  </div></section>
+
+  <section class="panel" id="asistente"><div class="inner">
+    <div class="sec-head">
+      <h2 class="h2">¿Qué luz le corresponde <span class="grad-text">a mi tarea?</span></h2>
+      <p class="prose">Respondé las preguntas y obtené una luz sugerida con sus pautas. La decisión final es tuya.</p>
+    </div>
+    <div class="assistant">
+      <form class="sheet glass" id="f" novalidate>
+        <label class="field"><span>Título de la tarea (opcional)</span><input type="text" id="titulo" maxlength="140" placeholder="Ej.: Informe sobre basura electrónica"></label>
+        <div class="qgroup"><p>Objetivo y evaluación</p>
+          <fieldset class="qrow"><legend>¿La habilidad central que evaluás es algo que la IA podría hacer por el estudiante?<small>Escribir, crear, interpretar, razonar, resolver.</small></legend>
+            <span class="yn"><label><input type="radio" name="q1" id="q1-si" value="1"> Sí</label><label><input type="radio" name="q1" id="q1-no" value="0" checked> No</label></span></fieldset>
+          <fieldset class="qrow"><legend>¿Es una producción creativa o con voz personal?</legend>
+            <span class="yn"><label><input type="radio" name="q2" id="q2-si" value="1"> Sí</label><label><input type="radio" name="q2" id="q2-no" value="0" checked> No</label></span></fieldset>
+          <fieldset class="qrow"><legend>¿Es una evaluación individual o de acreditación?</legend>
+            <span class="yn"><label><input type="radio" name="q3" id="q3-si" value="1"> Sí</label><label><input type="radio" name="q3" id="q3-no" value="0" checked> No</label></span></fieldset>
+          <fieldset class="qrow"><legend>¿Vas a poder ver el proceso?<small>Borradores, apuntes, trabajo en clase, defensa oral.</small></legend>
+            <span class="yn"><label><input type="radio" name="q4" id="q4-si" value="1" checked> Sí</label><label><input type="radio" name="q4" id="q4-no" value="0"> No</label></span></fieldset>
+        </div>
+        <div class="qgroup"><p>Información y datos</p>
+          <fieldset class="qrow"><legend>¿La tarea requiere buscar o usar datos, hechos o fuentes?</legend>
+            <span class="yn"><label><input type="radio" name="q5" id="q5-si" value="1" checked> Sí</label><label><input type="radio" name="q5" id="q5-no" value="0"> No</label></span></fieldset>
+          <fieldset class="qrow"><legend>¿Podría involucrar datos personales o de terceros?<small>Nombres, fotos, encuestas, información del colegio.</small></legend>
+            <span class="yn"><label><input type="radio" name="q6" id="q6-si" value="1"> Sí</label><label><input type="radio" name="q6" id="q6-no" value="0" checked> No</label></span></fieldset>
+        </div>
+        <div class="qgroup"><p>Rol de la IA y contexto</p>
+          <fieldset class="qrow"><legend>¿La IA sería un apoyo y no el núcleo de la tarea?<small>Organizar, repasar, formatear, explicar de otra forma.</small></legend>
+            <span class="yn"><label><input type="radio" name="q7" id="q7-si" value="1"> Sí</label><label><input type="radio" name="q7" id="q7-no" value="0" checked> No</label></span></fieldset>
+          <fieldset class="qrow"><legend>¿Aprender a usar la IA críticamente es parte del objetivo?</legend>
+            <span class="yn"><label><input type="radio" name="q8" id="q8-si" value="1"> Sí</label><label><input type="radio" name="q8" id="q8-no" value="0" checked> No</label></span></fieldset>
+          <fieldset class="qrow"><legend>¿Todo el curso tiene acceso a una herramienta apta para su edad?</legend>
+            <span class="yn"><label><input type="radio" name="q9" id="q9-si" value="1" checked> Sí</label><label><input type="radio" name="q9" id="q9-no" value="0"> No</label></span></fieldset>
+        </div>
+        <label class="field"><span>Indicaciones propias (opcional)</span><textarea id="extra" maxlength="800" placeholder="Ej.: Podés usar IA solo para encontrar fuentes iniciales."></textarea></label>
+      </form>
+      <aside class="result glass" id="res" aria-live="polite"></aside>
+    </div>
+  </div></section>
+
+  <section class="panel" id="acompanar"><div class="inner">
+    <div class="sec-head">
+      <h2 class="h2">Al asignar, durante <span class="grad-text">y al corregir</span></h2>
+    </div>
+    <div class="pasos">
+      <div class="pasos-grid three">
+        <div class="paso glass"><span class="n">1</span><h3>Al asignar</h3><p>Marcá la luz arriba de la consigna, en la fotocopia, el pizarrón o la tarea digital. Explicá en clase por qué elegiste ese color y entregá la declaración de uso junto con la consigna.</p></div>
+        <div class="paso glass"><span class="n">2</span><h3>Durante</h3><p>Pedí evidencias del proceso, como borradores a mano, apuntes o esquemas. Reservá un momento en el aula para avanzar y, si surge una duda sobre la luz, conversala con el grupo.</p></div>
+        <div class="paso glass"><span class="n">3</span><h3>Al corregir</h3><p>Leé la declaración junto con el trabajo. Valorá la honestidad: declarar un uso indebido es mejor que ocultarlo. Ante una sospecha, preguntá antes de sancionar.</p></div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="panel" id="declaracion"><div class="inner">
+    <div class="sec-head">
+      <h2 class="h2">Plantilla para adjuntar <span class="grad-text">a cada tarea</span></h2>
+      <p class="prose">Se adjunta a cada entrega, en papel o en digital. En tareas rojas también se completa, confirmando que no se usó IA.</p>
+    </div>
+    <div class="decl">
+      <div class="decl-doc glass">
+        <strong>Declaración de uso de IA</strong>
+        <div>Nombre y curso:</div><div class="ln"></div>
+        <div>Luz de la tarea: ☐ Rojo ☐ Amarillo ☐ Verde</div>
+        <div>¿Usé IA? ☐ No ☐ Sí. Herramienta:</div><div class="ln"></div>
+        <div>Para qué la usé y cómo:</div><div class="ln"></div><div class="ln"></div>
+        <div>Qué chequeé y en qué fuentes:</div><div class="ln"></div>
+        <div>☐ No compartí datos personales míos, de otras personas ni del colegio.</div>
+        <div>Qué parte del trabajo es completamente mía:</div><div class="ln"></div>
+        <div>☐ Declaro que esta información es verdadera.</div>
+      </div>
+      <div class="uses">
+        <div class="use glass"><span class="badge brand"><svg class="ico"><use href="#i-printer"/></svg></span><div><b>En papel</b><p>Imprimí la versión recortable del kit, dos por hoja A4, y pedí que se abroche al trabajo.</p></div></div>
+        <div class="use glass"><span class="badge light"><svg class="ico"><use href="#i-file-text"/></svg></span><div><b>En digital</b><p>Pegala al final de un documento plantilla o armá un formulario con estas preguntas una sola vez.</p></div></div>
+        <div class="row"><button type="button" class="btn btn-primary btn-sm" id="copiar-decl"><svg class="ico"><use href="#i-copy"/></svg>Copiar plantilla</button><span class="copied" id="msg-decl" aria-live="polite"></span></div>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ======================= ESTUDIANTES ======================= -->
+<div class="view" id="estudiantes" hidden>
+  <section class="panel"><div class="inner">
+    <div class="hero glass">
+      <div class="blob" aria-hidden="true"></div>
+      <div class="first">
+        <h1 class="display">¿Cómo trabajo según <span class="grad-text">la luz de mi tarea?</span></h1>
+        <p class="prose">La luz está en el encabezado de la consigna o en el pizarrón. Tocala en el semáforo para ver qué pasos seguir, qué herramientas usar y qué evitar.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="sem-col">
+        <div class="sem" role="group" aria-label="Semáforo">
+          <button type="button" class="lamp lv-rojo" data-light="rojo" aria-pressed="false"><span class="bulb"></span><span class="lab"><b>Rojo</b><small>Sin IA</small></span></button>
+          <button type="button" class="lamp lv-amarillo" data-light="amarillo" aria-pressed="false"><span class="bulb"></span><span class="lab"><b>Amarillo</b><small>Con pautas</small></span></button>
+          <button type="button" class="lamp lv-verde" data-light="verde" aria-pressed="false"><span class="bulb"></span><span class="lab"><b>Verde</b><small>Uso libre</small></span></button>
+        </div>
+        <span class="sem-hint"><svg class="ico"><use href="#i-mouse"/></svg>Tocá la luz de tu tarea</span>
+        <button type="button" class="btn btn-ghost btn-sm sem-reset" hidden>Volver al inicio</button>
+      </div>
+
+      <div class="panels" aria-live="polite">
+        <div class="lpanel" data-light="todas">
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-info"/></svg>Antes de abrir una IA</p>
+            <div class="pasos">
+              <div class="pasos-grid">
+                <div class="paso glass"><span class="n">1</span><h3>¿Qué luz tiene?</h3><p>Si no la ves en la consigna, preguntá.</p></div>
+                <div class="paso glass"><span class="n">2</span><h3>¿Es apta para tu edad?</h3><p>Usá las herramientas que habilite el colegio o tu familia.</p></div>
+                <div class="paso glass"><span class="n">3</span><h3>¿Datos personales?</h3><p>Nombre, DNI, dirección, fotos o datos de otros: nunca.</p></div>
+                <div class="paso glass"><span class="n">4</span><h3>¿Podés explicarlo?</h3><p>Si no podrías explicarlo con tus palabras, todavía no es tuyo.</p></div>
+              </div>
+            </div>
+          </div>
+          <div class="ov">
+            <button type="button" class="ov-item glass lv-rojo" data-go="rojo"><span class="ldot"></span><span><b>Rojo: trabajo de autor</b><span>Sin IA en ninguna etapa.</span></span><svg class="ico go-ico"><use href="#i-arrow-right"/></svg></button>
+            <button type="button" class="ov-item glass lv-amarillo" data-go="amarillo"><span class="ldot"></span><span><b>Amarillo: investigación verificada</b><span>La IA te orienta; vos verificás y escribís.</span></span><svg class="ico go-ico"><use href="#i-arrow-right"/></svg></button>
+            <button type="button" class="ov-item glass lv-verde" data-go="verde"><span class="ldot"></span><span><b>Verde: la IA como compañera de estudio</b><span>Para organizarte, repasar o practicar.</span></span><svg class="ico go-ico"><use href="#i-arrow-right"/></svg></button>
+          </div>
+        </div>
+
+        <!-- Estudiantes: rojo -->
+        <div class="lpanel lv-rojo" data-light="rojo" hidden>
+          <div class="lhead glass"><span class="big"></span><div><h2>Rojo: trabajo de autor</h2><p>En esta tarea lo que importa es tu propio proceso: pensar, crear, escribir o comprender. No se usa IA en ninguna etapa.</p><span class="lpill">Sin IA</span></div></div>
+          <div class="tl-track"><div class="rail" aria-hidden="true"></div>
+            <ol class="tl-steps">
+              <li><span class="tl-dot">1</span><div class="tl-txt"><p class="lbl">Entendé la consigna</p><p>Subrayá qué te piden y en qué formato. Si algo no se entiende, preguntalo en clase.</p></div></li>
+              <li><span class="tl-dot">2</span><div class="tl-txt"><p class="lbl">Pensá antes de escribir</p><p>Hacé una lluvia de ideas, un esquema o un mapa conceptual en papel.</p></div></li>
+              <li><span class="tl-dot">3</span><div class="tl-txt"><p class="lbl">Armá un borrador</p><p>No tiene que salir perfecto. Guardalo: es la prueba de tu proceso.</p></div></li>
+              <li><span class="tl-dot">4</span><div class="tl-txt"><p class="lbl">Revisá</p><p>¿Respondí lo que pide la consigna? ¿Se entiende? ¿Revisé la ortografía?</p></div></li>
+              <li><span class="tl-dot">5</span><div class="tl-txt"><p class="lbl">Pedí una devolución humana</p><p>Un compañero, alguien de tu familia o el docente pueden ayudarte más que una IA.</p></div></li>
+            </ol>
+          </div>
+          <div class="chipsets">
+            <div class="chipset glass"><p class="block-title"><svg class="ico"><use href="#i-book-open"/></svg>Herramientas que sí</p>
+              <div class="chips"><span class="tchip"><svg class="ico"><use href="#i-pencil"/></svg>Cuaderno y borradores</span><span class="tchip"><svg class="ico"><use href="#i-book-open"/></svg>Libros y biblioteca</span><span class="tchip"><svg class="ico"><use href="#i-search"/></svg>Diccionario</span><span class="tchip"><svg class="ico"><use href="#i-timer"/></svg>Pomodoro 25 + 5</span></div></div>
+            <div class="chipset glass"><p class="block-title"><svg class="ico"><use href="#i-lightbulb"/></svg>Si te trabás</p>
+              <div class="chips"><span class="tchip">Releé la consigna en voz alta</span><span class="tchip">Explicale a otro qué tenés que hacer</span><span class="tchip">Volvé a los ejemplos de clase</span><span class="tchip">Preguntale al docente</span></div></div>
+          </div>
+        </div>
+
+        <!-- Estudiantes: amarillo -->
+        <div class="lpanel lv-amarillo" data-light="amarillo" hidden>
+          <div class="lhead glass"><span class="big"></span><div><h2>Amarillo: investigación verificada</h2><p>Podés usar IA para orientarte, pero la entrega la hacés vos. Todo lo que te diga la IA se verifica antes de usarlo.</p><span class="lpill">Con pautas</span></div></div>
+          <div class="tl-track"><div class="rail" aria-hidden="true"></div>
+            <ol class="tl-steps">
+              <li><span class="tl-dot">1</span><div class="tl-txt"><p class="lbl">Primero vos</p><p>Escribí qué sabés del tema y qué preguntas tenés, antes de abrir cualquier herramienta.</p></div></li>
+              <li><span class="tl-dot">2</span><div class="tl-txt"><p class="lbl">Usá la IA para orientarte</p><p>Pedile un panorama, conceptos clave o pistas de dónde buscar. No le pidas que haga la tarea.</p></div></li>
+              <li><span class="tl-dot">3</span><div class="tl-txt"><p class="lbl">Verificá en dos fuentes</p><p>Buscá cada dato importante fuera de la IA. Si no aparece en otra fuente, no lo uses.</p></div></li>
+              <li><span class="tl-dot">4</span><div class="tl-txt"><p class="lbl">Tomá notas con tus palabras</p><p>Anotá de dónde salió cada dato.</p></div></li>
+              <li><span class="tl-dot">5</span><div class="tl-txt"><p class="lbl">Escribí vos la entrega</p><p>Con tus notas, no con el texto de la IA.</p></div></li>
+              <li><span class="tl-dot">6</span><div class="tl-txt"><p class="lbl">Completá la declaración</p><p>Qué herramienta usaste, para qué y qué verificaste.</p></div></li>
+            </ol>
+          </div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-messages-square"/></svg>Cómo preguntarle a la IA</p>
+            <div class="quotes">
+              <figure class="quote glass"><svg class="ico"><use href="#i-quote"/></svg><blockquote>Explicame qué es la economía circular con ejemplos simples y decime en qué tipo de fuentes puedo profundizar.</blockquote></figure>
+              <figure class="quote glass"><svg class="ico"><use href="#i-quote"/></svg><blockquote>¿Qué podría estar mal o incompleto en tu respuesta?</blockquote></figure>
+              <figure class="quote glass"><svg class="ico"><use href="#i-quote"/></svg><blockquote>Dame preguntas para guiar mi investigación, sin responderlas.</blockquote></figure>
+              <figure class="quote glass"><svg class="ico"><use href="#i-quote"/></svg><blockquote>Marcame dónde no se entiende mi borrador, sin reescribirlo.</blockquote></figure>
+            </div>
+          </div>
+          <div class="chipsets">
+            <div class="chipset glass"><p class="block-title"><svg class="ico"><use href="#i-search"/></svg>Herramientas</p>
+              <div class="chips"><span class="tchip"><svg class="ico"><use href="#i-sparkles"/></svg>IA habilitada por el colegio o tu familia</span><span class="tchip"><svg class="ico"><use href="#i-search"/></svg>Google Académico</span><span class="tchip"><svg class="ico"><use href="#i-shield-check"/></svg>Sitios .gob.ar y .edu.ar</span><span class="tchip"><svg class="ico"><use href="#i-check"/></svg>Chequeado</span><span class="tchip"><svg class="ico"><use href="#i-file-text"/></svg>Bitácora de preguntas</span></div></div>
+            <div class="chipset glass"><p class="block-title" style="color:var(--rojo)"><svg class="ico"><use href="#i-ban"/></svg>Nunca</p>
+              <div class="chips"><span class="tchip no"><svg class="ico"><use href="#i-ban"/></svg>Escribir datos personales</span><span class="tchip no"><svg class="ico"><use href="#i-ban"/></svg>Copiar y pegar respuestas</span><span class="tchip no"><svg class="ico"><use href="#i-ban"/></svg>Usar un dato sin verificar</span></div></div>
+          </div>
+        </div>
+
+        <!-- Estudiantes: verde -->
+        <div class="lpanel lv-verde" data-light="verde" hidden>
+          <div class="lhead glass"><span class="big"></span><div><h2>Verde: la IA como compañera de estudio</h2><p>Podés trabajar en compañía de la IA para organizarte, repasar o practicar. La clave es que te ayude a aprender, no que aprenda por vos.</p><span class="lpill">Uso libre</span></div></div>
+          <div class="tl-track"><div class="rail" aria-hidden="true"></div>
+            <ol class="tl-steps">
+              <li><span class="tl-dot">1</span><div class="tl-txt"><p class="lbl">Intentá primero sin ayuda</p><p>Respondé o resolvé lo que puedas. Así sabés qué te falta.</p></div></li>
+              <li><span class="tl-dot">2</span><div class="tl-txt"><p class="lbl">Pedile que te pregunte</p><p>Que te tome examen, no que te dé las respuestas.</p></div></li>
+              <li><span class="tl-dot">3</span><div class="tl-txt"><p class="lbl">Pedí otra explicación</p><p>Cuando algo no cierra, pedí un ejemplo distinto o más simple.</p></div></li>
+              <li><span class="tl-dot">4</span><div class="tl-txt"><p class="lbl">Cerrá sin ayuda</p><p>Explicá el tema con tus palabras, sin mirar. Si no podés, volvé a repasar.</p></div></li>
+              <li><span class="tl-dot">5</span><div class="tl-txt"><p class="lbl">Mencioná el uso</p><p>En la entrega, contá qué herramienta usaste y para qué.</p></div></li>
+            </ol>
+          </div>
+          <div class="chipsets">
+            <div class="chipset glass"><p class="block-title"><svg class="ico"><use href="#i-sparkles"/></svg>Buenos usos</p>
+              <div class="chips"><span class="tchip"><svg class="ico"><use href="#i-calendar"/></svg>Plan de estudio o cronograma</span><span class="tchip"><svg class="ico"><use href="#i-layers"/></svg>Tarjetas de repaso</span><span class="tchip"><svg class="ico"><use href="#i-messages-square"/></svg>Practicar inglés</span><span class="tchip"><svg class="ico"><use href="#i-pencil"/></svg>Ortografía de un texto propio</span></div></div>
+            <div class="chipset glass"><p class="block-title"><svg class="ico"><use href="#i-smartphone"/></svg>Herramientas</p>
+              <div class="chips"><span class="tchip"><svg class="ico"><use href="#i-sparkles"/></svg>IA habilitada por el colegio o tu familia</span><span class="tchip"><svg class="ico"><use href="#i-layers"/></svg>Anki o Quizlet</span><span class="tchip"><svg class="ico"><use href="#i-calendar"/></svg>Agenda o calendario</span></div></div>
+          </div>
+          <div class="aic-strip"><span class="badge light"><svg class="ico"><use href="#i-lightbulb"/></svg></span><p><b>Una prueba rápida:</b> si sin la IA no podés hacerlo, todavía no lo aprendiste.</p></div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+</div>
+
+<!-- ======================= FAMILIAS ======================= -->
+<div class="view" id="familias" hidden>
+  <section class="panel"><div class="inner">
+    <div class="hero glass">
+      <div class="blob" aria-hidden="true"></div>
+      <div class="first">
+        <h1 class="display">¿Cómo acompaño <span class="grad-text">las tareas en casa?</span></h1>
+        <p class="prose">El colegio marca cada tarea con una luz que indica cuánto se puede usar la IA. La luz aparece en el encabezado de la consigna o en el cuaderno. Tóquenla en el semáforo para ver cuándo alentar un buen uso y cuándo profundizar la pauta.</p>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="sem-col">
+        <div class="sem" role="group" aria-label="Semáforo">
+          <button type="button" class="lamp lv-rojo" data-light="rojo" aria-pressed="false"><span class="bulb"></span><span class="lab"><b>Rojo</b><small>Sin IA</small></span></button>
+          <button type="button" class="lamp lv-amarillo" data-light="amarillo" aria-pressed="false"><span class="bulb"></span><span class="lab"><b>Amarillo</b><small>Con pautas</small></span></button>
+          <button type="button" class="lamp lv-verde" data-light="verde" aria-pressed="false"><span class="bulb"></span><span class="lab"><b>Verde</b><small>Uso libre</small></span></button>
+        </div>
+        <span class="sem-hint"><svg class="ico"><use href="#i-mouse"/></svg>Toquen la luz de la tarea</span>
+        <button type="button" class="btn btn-ghost btn-sm sem-reset" hidden>Volver al inicio</button>
+      </div>
+
+      <div class="panels" aria-live="polite">
+        <div class="lpanel" data-light="todas">
+          <div class="ov">
+            <button type="button" class="ov-item glass lv-rojo" data-go="rojo"><span class="ldot"></span><span><b>Rojo: acompañar el esfuerzo propio</b><span>La tarea se hace sin IA, porque lo que se evalúa es su propio proceso.</span></span><svg class="ico go-ico"><use href="#i-arrow-right"/></svg></button>
+            <button type="button" class="ov-item glass lv-amarillo" data-go="amarillo"><span class="ldot"></span><span><b>Amarillo: acompañar la verificación</b><span>Puede usar IA como apoyo, sin compartir datos personales y verificando todo.</span></span><svg class="ico go-ico"><use href="#i-arrow-right"/></svg></button>
+            <button type="button" class="ov-item glass lv-verde" data-go="verde"><span class="ldot"></span><span><b>Verde: acompañar un uso sano</b><span>Puede usar IA para organizarse, repasar o practicar.</span></span><svg class="ico go-ico"><use href="#i-arrow-right"/></svg></button>
+          </div>
+          <div class="aic-strip"><span class="badge light"><svg class="ico"><use href="#i-heart"/></svg></span><p>No hace falta saber de tecnología: alcanza con preguntar e interesarse. Cada tarea entregada lleva una declaración de uso de IA completada por el estudiante.</p></div>
+        </div>
+
+        <!-- Familias: rojo -->
+        <div class="lpanel lv-rojo" data-light="rojo" hidden>
+          <div class="lhead glass"><span class="big"></span><div><h2>Rojo: acompañar el esfuerzo propio</h2><p>El objetivo es que piense, cree o escriba por su cuenta. La mejor ayuda es dar tiempo, espacio y confianza, sin resolver por ellos.</p><span class="lpill">Sin IA</span></div></div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-hand"/></svg>Cómo acompañar</p>
+            <div class="conds">
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-house"/></svg></span>Ofrecer un lugar y un momento sin pantallas para trabajar.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-calendar"/></svg></span>Ayudar a organizar el tiempo, sobre todo en tareas largas.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-messages-square"/></svg></span>Preguntar por el proceso: “¿cómo empezaste?”, “¿qué te costó?”.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-heart"/></svg></span>Valorar los borradores y el esfuerzo, no solo el resultado.</div>
+            </div>
+          </div>
+          <div class="compare">
+            <div class="side go glass"><p class="side-head"><span class="badge ok"><svg class="ico"><use href="#i-check"/></svg></span>Alentar cuando</p>
+              <div class="signals">
+                <p class="signal"><svg class="ico"><use href="#i-check"/></svg>Se traba y busca resolverlo por su cuenta.</p>
+                <p class="signal"><svg class="ico"><use href="#i-check"/></svg>Pide ayuda a una persona: un compañero, la familia, el docente.</p>
+                <p class="signal"><svg class="ico"><use href="#i-check"/></svg>Muestra borradores, tachones y versiones.</p>
+              </div></div>
+            <div class="side deep glass"><p class="side-head"><span class="badge warn"><svg class="ico"><use href="#i-alert"/></svg></span>Profundizar la pauta cuando</p>
+              <div class="signals">
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>El trabajo no suena a su forma de escribir o de hablar.</p>
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>Terminó muy rápido algo que debía llevar tiempo.</p>
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>No puede explicar con sus palabras lo que entregó.</p>
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>Dice que usó la IA “solo para arrancar”.</p>
+              </div>
+              <p class="next"><svg class="ico"><use href="#i-arrow-right"/></svg>Conversar sin acusar, pedirle que lo explique, recordar por qué la tarea es roja y avisar al docente si se repite.</p></div>
+          </div>
+        </div>
+
+        <!-- Familias: amarillo -->
+        <div class="lpanel lv-amarillo" data-light="amarillo" hidden>
+          <div class="lhead glass"><span class="big"></span><div><h2>Amarillo: acompañar la verificación</h2><p>Puede usar IA como apoyo, pero tiene que comprobar lo que le responde y cuidar sus datos. Es una buena oportunidad para practicar juntos el pensamiento crítico.</p><span class="lpill">Con pautas</span></div></div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-hand"/></svg>Cómo acompañar</p>
+            <div class="conds">
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-messages-square"/></svg></span>Preguntar: “¿cómo sabés que eso es cierto?”.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-search"/></svg></span>Buscar juntos un dato en otra fuente: un libro, un diario, un sitio oficial.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-shield-check"/></svg></span>Revisar que no cargue nombres, fotos ni datos de la familia, del hogar o del colegio.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-file-text"/></svg></span>Pedirle que muestre la declaración de uso antes de entregar.</div>
+            </div>
+          </div>
+          <div class="compare">
+            <div class="side go glass"><p class="side-head"><span class="badge ok"><svg class="ico"><use href="#i-check"/></svg></span>Alentar cuando</p>
+              <div class="signals">
+                <p class="signal"><svg class="ico"><use href="#i-check"/></svg>Compara la respuesta de la IA con otras fuentes.</p>
+                <p class="signal"><svg class="ico"><use href="#i-check"/></svg>Reescribe con sus palabras.</p>
+                <p class="signal"><svg class="ico"><use href="#i-check"/></svg>Anota qué le preguntó a la IA y qué hizo con la respuesta.</p>
+              </div></div>
+            <div class="side deep glass"><p class="side-head"><span class="badge warn"><svg class="ico"><use href="#i-alert"/></svg></span>Profundizar la pauta cuando</p>
+              <div class="signals">
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>Copia y pega sin leer.</p>
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>Comparte nombres, fotos, direcciones o datos del colegio.</p>
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>Cree todo lo que dice la IA, sin dudar.</p>
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>No completa la declaración, o la completa sin cuidado.</p>
+              </div>
+              <p class="next"><svg class="ico"><use href="#i-arrow-right"/></svg>Repasar juntos las pautas amarillas, revisar qué datos se compartieron y, si hace falta, consultar al docente.</p></div>
+          </div>
+        </div>
+
+        <!-- Familias: verde -->
+        <div class="lpanel lv-verde" data-light="verde" hidden>
+          <div class="lhead glass"><span class="big"></span><div><h2>Verde: acompañar un uso sano</h2><p>Puede usar la IA para organizarse, repasar o practicar. Lo importante es que siga siendo quien aprende y que el uso no ocupe más lugar del necesario.</p><span class="lpill">Uso libre</span></div></div>
+          <div>
+            <p class="block-title"><svg class="ico"><use href="#i-hand"/></svg>Cómo acompañar</p>
+            <div class="conds">
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-eye"/></svg></span>Interesarse por cómo la usa y qué le resulta útil.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-users"/></svg></span>Proponer usarla juntos para repasar antes de una prueba.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-moon"/></svg></span>Acordar horarios y tiempo de pantalla.</div>
+              <div class="cond glass"><span class="badge light"><svg class="ico"><use href="#i-file-text"/></svg></span>Recordarle que mencione el uso en la entrega.</div>
+            </div>
+          </div>
+          <div class="compare">
+            <div class="side go glass"><p class="side-head"><span class="badge ok"><svg class="ico"><use href="#i-check"/></svg></span>Alentar cuando</p>
+              <div class="signals">
+                <p class="signal"><svg class="ico"><use href="#i-check"/></svg>Le pide que le haga preguntas para repasar.</p>
+                <p class="signal"><svg class="ico"><use href="#i-check"/></svg>La usa para organizar mejor sus tiempos.</p>
+                <p class="signal"><svg class="ico"><use href="#i-check"/></svg>Practica un idioma o pide otra explicación de un tema.</p>
+              </div></div>
+            <div class="side deep glass"><p class="side-head"><span class="badge warn"><svg class="ico"><use href="#i-alert"/></svg></span>Profundizar la pauta cuando</p>
+              <div class="signals">
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>La usa para todo, también en tareas rojas o amarillas.</p>
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>No puede estudiar sin ella.</p>
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>La usa hasta tarde o le quita tiempo de descanso.</p>
+                <p class="signal"><svg class="ico"><use href="#i-alert"/></svg>Empieza a contarle cosas personales o a buscar en ella compañía o consejo.</p>
+              </div>
+              <p class="next"><svg class="ico"><use href="#i-arrow-right"/></svg>Conversar, poner límites de tiempo y, si hay señales de que la usa como apoyo emocional, buscar acompañamiento del colegio.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="panel" id="f-cuidados"><div class="inner">
+    <div class="sec-head">
+      <h2 class="h2">Cuidados básicos <span class="grad-text">en casa</span></h2>
+    </div>
+    <div class="cards5">
+      <div class="care glass"><span class="badge brand"><svg class="ico"><use href="#i-shield-check"/></svg></span><h3>Edad mínima</h3><p>Muchas apps de IA tienen edad mínima o piden consentimiento familiar, y algunas son solo para mayores de 18. Revisen cuál usa y con qué cuenta.</p></div>
+      <div class="care glass"><span class="badge brand"><svg class="ico"><use href="#i-eye"/></svg></span><h3>Datos personales</h3><p>Nunca nombres completos, DNI, direcciones, fotos ni información de la familia o del colegio.</p></div>
+      <div class="care glass"><span class="badge brand"><svg class="ico"><use href="#i-alert"/></svg></span><h3>La IA se equivoca</h3><p>Puede inventar datos, fechas y citas con total seguridad. Todo se verifica.</p></div>
+      <div class="care glass"><span class="badge brand"><svg class="ico"><use href="#i-heart"/></svg></span><h3>No es una persona</h3><p>Para temas personales o emocionales, lo mejor es hablar con alguien de confianza.</p></div>
+      <div class="care glass"><span class="badge brand"><svg class="ico"><use href="#i-users"/></svg></span><h3>Nunca es obligatoria</h3><p>Si en casa no hay acceso a una herramienta de IA, no pasa nada: ninguna tarea la exige.</p></div>
+    </div>
+  </div></section>
+
+  <section class="panel" id="f-conversar"><div class="inner">
+    <div class="sec-head">
+      <h2 class="h2">Preguntas para hacer <span class="grad-text">en casa</span></h2>
+    </div>
+    <ul class="talk">
+      <li class="glass"><svg class="ico"><use href="#i-messages-square"/></svg>¿Qué luz tiene esta tarea y por qué te parece que la eligieron?</li>
+      <li class="glass"><svg class="ico"><use href="#i-messages-square"/></svg>¿Qué parte hiciste sin ayuda?</li>
+      <li class="glass"><svg class="ico"><use href="#i-messages-square"/></svg>¿Le preguntaste algo a la IA? ¿Qué te respondió?</li>
+      <li class="glass"><svg class="ico"><use href="#i-messages-square"/></svg>¿Cómo comprobaste que era cierto?</li>
+      <li class="glass"><svg class="ico"><use href="#i-messages-square"/></svg>¿Me explicás lo que aprendiste?</li>
+    </ul>
+    <div class="aic-strip" style="margin-top:1.25rem"><span class="badge light"><svg class="ico"><use href="#i-info"/></svg></span><p>Conviene contactar al docente si hay dudas sobre la luz de una tarea, si notan dependencia de la IA o si su uso genera conflictos en casa.</p></div>
+  </div></section>
+</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <span>Conexiones Inteligentes, Nueva Escuela Argentina, La Plata</span>
+    <span>Criterios en revisión permanente junto a la comunidad educativa</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
